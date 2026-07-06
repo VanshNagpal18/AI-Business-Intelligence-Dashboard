@@ -91,11 +91,7 @@ cp .env.example .env
 ```
 
 Edit `backend/.env` with your credentials:
-```env
-GEMINI_API_KEY=AIzaSyCAYS6W_LVuxZ4uPKB_Wfr257n-TZkiPd0
-SUPABASE_URL=your_supabase_project_url
-SUPABASE_KEY=your_supabase_anon_key
-```
+
 
 #### 3. Set up the Frontend
 
